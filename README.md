@@ -1,1 +1,1 @@
-# meeting-follow-up-email
+# meeting-follow-up-emailWhere to paste it:                                                                                                    Turns rough meeting notes or a transcript into a follow-up email with decisions, action items, owners, deadlines, and open questions—without inventing missing owners or dates.
